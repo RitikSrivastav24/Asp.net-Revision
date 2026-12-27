@@ -1,0 +1,96 @@
+**** Collections  ****
+
+Ans- A Collection is an object is used to store and manipulate multiple values.
+     In other words, a collection is a group of objects that can be treated as a single unit. Collections are used to store, retireve, and manipulate 
+     data in a structured way. They provide various methods and properties to perform operations on the stored data.
+
+     for example:
+
+     without a collection 
+     string name = "John",
+     string name1 = "Jane",
+     string name2 = "Doe";
+     string[] names = new string[3];
+
+     with a collection
+     List<string> names = new List<string>();
+     names.add("John"); 
+     names.add("Jane");
+
+     with collection we can add, store , access and remove data dynamically.
+     Collections are used in programming languages like C#, Java, and Python to manage data efficiently. They can be 
+     categorized into different types such as lists, sets, queues, stacks, and dictionaries, each serving a specific 
+     purpose based on the requirements of the application.
+
+     Question: List vs Array
+     Array- Fixed size. once created, the size of an array cannot be changed.
+     List- Dynamic Size. We can add or remove elements whenever needed.
+
+     Array Example: 
+     string[] names = new string[3];
+     names[0] = "John";
+     names[1] = "Jane";
+     List Example:
+     List<string> names = new List<string>();
+     names.Add("John");
+     names.Add("Jane");
+     names.Add("Rahul");
+     names.Add("Priya");
+     
+
+
+*** There are different types of collections available in C#:
+1. List<T>: Dynamic ordered collection of elements of type T. It allows adding, removing, and accessing elements by index.
+2. Dictionary<TKey, TValue>: Collection of key-value pairs where each key is unique. It allows fast retrieval of values based on keys.
+3. HashSet<T>: Unordered collection of unique elements of type T. It does not allow duplicate values.
+4. Queue<T>: First-in, first-out (FIFO) collection of elements of type T. It allows adding elements to the end and removing elements from the front.
+5. Stack<T>: Last-in, first-out (LIFO) collection of elements of type T. It allows adding elements to the top and removing elements from the top.
+6. ArrayList: Non-generic collection that can store elements of different types. It allows dynamic resizing and provides methods for adding, removing, and accessing elements.
+
+
+
+Question1: Is every List a Collection, and is every Collection a List?
+Ans- No, not every List is a Collection, and not every Collection is a List becuase List is a specific type
+     of Collection that allows dynamic resizing and provides methods for adding, removing, and accessing 
+     elements by index. Collections can include other types such as Dictionary, HashSet, Queue, and Stack, 
+     which have different characteristics and use cases.
+
+
+**************************************************************************************************************************************************************************
+
+**-- Dictionary  --**
+  Dictionary is a collection of key-value pairs where each key is unique. It allows fast retrieval of values based on keys.
+  for example. imagine in a university there are 10000 students and each student has a unique roll number. We can use a dictionary to store 
+  the roll number as the key and the student's name as the value. This way, we can quickly retrieve a student's 
+  name using their roll number.
+  If we use list in this case, we would have to search through the entire list to find a student's name,
+  which would be inefficient.
+
+  Dictionary Example:
+  Dictionary<int, string> studentDictionary - new Dictionary<int, string>();
+  studentDictionary.Add(101, "John");
+  studentDictionary.Add(102, "Jane");
+  studentDictionary.Add(103, "Doe");
+
+  Console.WriteLine(studentDictionary[101]); // Output: John
+    Method/property             	Purpose
+      Add()	                Add key-value pair
+      Remove()	            Remove a key
+      ContainsKey()	        Check whether key exists
+      ContainsValue()    	Check whether value exists
+      TryGetValue()	        Safely retrieve a value
+      Count	                Total key-value pairs
+      Clear()	            Remove all pairs
+
+
+Q1. Can a Dictionary contain duplicate keys?
+Ans- No, a Dictionary cannot contain duplicate keys. Each key in a Dictionary must be unique. If we try to 
+add a key that already exists in the Dictionary, it will throw an exception.
+
+Q2. Which method checks whether a particular key exists?
+Ans- ContainsKey() method checks whether a particular key exists in the Dictionary. It returns true if the key 
+is found, otherwise false.
+
+
+***************************************************************************************************************************************************************
+* HashSet
